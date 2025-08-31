@@ -1,0 +1,16 @@
+# 依赖文件清单
+# 用于pip安装的Python包
+
+# 核心依赖
+openai-whisper
+
+# 翻译模型依赖
+transformers
+sentencepiece
+
+# 可选依赖（提升性能）
+torch
+torchaudio
+
+# 音频处理
+ffmpeg-python

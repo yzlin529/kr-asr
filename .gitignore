@@ -1,0 +1,42 @@
+# 虚拟环境
+venv/
+env/
+.env
+
+# 模型文件（太大，需要单独下载）
+models/*.pt
+models/*.bin
+models/*.safetensors
+
+# 输出文件
+output/*/
+
+# 音频文件（示例文件太大）
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+
+# 系统文件
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
